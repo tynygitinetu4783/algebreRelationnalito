@@ -1,4 +1,3 @@
-package fitenysql;
 
 import java.util.*;
 

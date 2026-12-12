@@ -1,4 +1,4 @@
-package fitenysql;
+
 
 /** Point d'entree du programme. */
 public class Main {

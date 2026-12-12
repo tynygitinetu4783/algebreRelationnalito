@@ -1,5 +1,3 @@
-package fitenysql;
-
 import java.util.Scanner;
 
 /** Gere la boucle de dialogue avec l'utilisateur dans le terminal. */
